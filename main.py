@@ -1,18 +1,25 @@
-from math import sqrt
-
-#### Fonction secondaire
-
+"""
+Module principal pour la vérification et l'affichage des nombres premiers.
+"""
 
 def isprime(p):
-
-    # votre code ici
-
-    pass
-
+    """
+indique si le nombre p est premier.
+p est un nombre positif.
+    """
+    if p in (1, 0):
+        return False
+    for i in range(2,p) :
+        if p%i == 0 :
+            return False
+    return True
 #### Fonction principale
 
 
 def main():
+    """
+affichage de la liste des nombres premiers inférieurs à 100
+    """
 
     # vos appels à la fonction secondaire ici
 
